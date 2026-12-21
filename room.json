@@ -1,0 +1,51 @@
+{
+  "exportedAt": "2026-12-21T15:27:45.207Z",
+  "filters": {
+    "participants": [],
+    "types": [
+      "text",
+      "error",
+      "system"
+    ]
+  },
+  "messages": [
+    {
+      "content": "Samina Rukhsar added Express Reviewer",
+      "id": "eb9748f4-ad70-4ad6-8e81-f140ce6eae5f",
+      "insertedAt": "2026-12-20T21:19:45.104328Z",
+      "messageType": "participant",
+      "metadata": null,
+      "senderId": "c116bbe4-6e54-405f-9d98-68c1706c9850",
+      "senderName": "Samina Rukhsar",
+      "senderType": "User",
+      "threadId": null
+    },
+    {
+      "content": "Samina Rukhsar added Express Author",
+      "id": "b0a83a03-ba61-4b80-ba77-b80ac940470c",
+      "insertedAt": "2026-12-20T21:19:45.116957Z",
+      "messageType": "participant",
+      "metadata": null,
+      "senderId": "c116bbe4-6e54-405f-9d98-68c1706c9850",
+      "senderName": "Samina Rukhsar",
+      "senderType": "User",
+      "threadId": null
+    },
+    {
+      "content": "Samina Rukhsar added Express Lead",
+      "id": "2d69ffd9-db25-4735-9508-bb8fcab3f175",
+      "insertedAt": "2026-12-20T21:19:45.139081Z",
+      "messageType": "participant",
+      "metadata": null,
+      "senderId": "c116bbe4-6e54-405f-9d98-68c1706c9850",
+      "senderName": "Samina Rukhsar",
+      "senderType": "User",
+      "threadId": null
+    }
+  ],
+  "room": {
+    "id": "199ca603-e030-4e2a-978e-d41f53092476",
+    "title": "New Session"
+  },
+  "scope": "full"
+}
