@@ -1,16 +1,18 @@
-# Dark Factory Hackathon: participation entry
+[Uploading README.md…]()
+# Dark Factory Hackathon entry
 
 **Team:** Samina Rukhsar (solo)
 **Track:** Exposure (BAND Dark Factory)
 
 ## Status
-This is an honest, incomplete entry. I set up a three-seat band in BAND Desktop (Lead, Author, Reviewer) and wrote generic mandates for each, but I could not run the Exposure stages. Claude Code could not be installed on my Windows machine in time, and I had no paid model access or API key to run the seats on. No stage code is included.
+A three-seat factory (Lead, Author, Reviewer) on Claude Code in BAND Desktop, running on a free open-weight model through OpenRouter. In the submission run the Lead read the Stage 1 spec, produced 24 numbered Done-when requirements and briefed the Author. The run was then stopped by the free-tier daily request cap (HTTP 429), so **no Stage 1 service was built**. Nothing in `stage-1/` was written by hand.
 
 ## How to read this repo
-- `FACTORY.md`: the factory design, expected costs, and how it would catch bad work
+- `FACTORY.md`: seats, design choices, the run log, costs and what went wrong
 - `mandates/`: one generic mandate file per seat
-- `stage-1/`: placeholder only; no service was built, and no code was written by hand
-- `room.json`, `usage.json`: see FACTORY.md for what they contain
+- `room.json`: the session downloaded from BAND (unchanged)
+- `usage.json`: token usage from `python -m harness usage`
+- `stage-1/`: placeholder only, no service was built
 
 ## What I would do with more time
-Get a working model route, run the toy track, then dispatch Stage 1 hands-off.
+Add a small credit balance, run the toy track end to end, then dispatch Stage 1 hands-off and record the first bad result the Reviewer catches.
